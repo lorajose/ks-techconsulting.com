@@ -1,0 +1,7 @@
+.ks-contact-links { display: flex; flex-wrap: wrap; gap: .65rem 1.4rem; margin: 1.25rem 0 0; padding: 0; list-style: none; }
+.ks-contact-links li { min-width: 0; max-width: 100%; }
+.ks-contact-links a { color: inherit; overflow-wrap: anywhere; text-decoration: underline; text-underline-offset: .2em; }
+.ks-contact-links a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.ks-contact-links .ks-contact-label { display: block; font-weight: 650; }
+.site-footer .ks-contact-links { margin-bottom: .75rem; }
+.ks-contact-shortcut { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
