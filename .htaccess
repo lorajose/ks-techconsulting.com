@@ -1,4 +1,6 @@
 RewriteEngine On
+RewriteRule ^salesforce/?$ / [R=302,L,NC]
+RewriteRule ^es/salesforce/?$ /es.html [R=302,L,NC]
 # Reversible public marketing redirects; retain original files and lead handlers.
 RewriteRule ^(contact|support)\.html$ /start.html [R=302,L,NC]
 RewriteRule ^(about|team|testimonial)\.html$ /#team [NE,R=302,L,NC]
