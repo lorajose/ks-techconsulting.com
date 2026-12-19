@@ -1,7 +1,10 @@
 RewriteEngine On
-RewriteRule ^(contact|support)\.html$ /start.html [R=301,L,NC]
-RewriteRule ^(service|feature|faq|project)\.html$ /solutions.html [R=301,L,NC]
-RewriteRule ^(team|testimonial)\.html$ /about.html [R=301,L,NC]
+# Reversible public marketing redirects; retain original files and lead handlers.
+RewriteRule ^(contact|support)\.html$ /start.html [R=302,L,NC]
+RewriteRule ^(about|team|testimonial)\.html$ /#team [NE,R=302,L,NC]
+RewriteRule ^contracts\.html$ /#partners [NE,R=302,L,NC]
+RewriteRule ^reparacion-salesforce\.html$ /es.html#services [NE,R=302,L,NC]
+RewriteRule ^(service|feature|faq|project|solutions|salesforce-repair|ai-adoption|ai-lab|nodejs-integrations|pos-commerce|lead-handoff|lead-response-guard)\.html$ /#services [NE,R=302,L,NC]
 RewriteCond %{HTTPS} off
 RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
